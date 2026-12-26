@@ -3,8 +3,11 @@
 Forward test of the S&P 500 volatile-dip limit buy: an automated bot on a Pepperstone cTrader
 **demo** account, running as AWS Lambdas, signals from yfinance daily bars.
 
-This project follows the ~/dev platform conventions (see `../CLAUDE.md` and `../platform/docs/`),
-with the deviations listed below. Generated from the platform template at v0.1.2;
+This project follows the platform rules, with the deviations listed below:
+
+@~/dev/trading/platform/docs/project-rules.md
+
+Generated from the platform template at v0.1.2;
 `.copier-answers.yml` records the choices (it still says `envs: demo,live`, see the deviations: a
 `copier update` will try to recreate `demo`/`live` files and the template deploy workflow — reject
 those hunks).

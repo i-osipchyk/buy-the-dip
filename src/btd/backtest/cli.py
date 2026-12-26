@@ -1,6 +1,6 @@
 """Backtest CLI (ARCHITECTURE §11): Hermes-format bars in, Hermes-format trades CSV out.
 
-    uv run python -m btd.backtest --bars ~/dev/hermes/.hermes_cache/bars/yfinance \\
+    uv run python -m btd.backtest --bars ~/dev/trading/hermes/.hermes_cache/bars/yfinance \\
         --start 2023-01-01 --end 2026-10-14 --cost-bp 3 --tag holdout_c3
 
 Bars: one ``<TICKER>_1d.parquet`` per ticker (``ts`` seconds, open/high/low/close), the format of
