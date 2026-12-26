@@ -8,7 +8,7 @@ except where marked as parallel.
 
 ## Phase 0: Scaffolding
 
-- [x] `uvx copier copy --trust ~/dev/platform .` into this repo: `project_name=buy-the-dip`,
+- [x] `uvx copier copy --trust ~/dev/trading/platform .` into this repo: `project_name=buy-the-dip`,
       `slug=btd`, `package=btd`, `uses_llm=no`, `deploy_lambda=yes`. Keep the existing
       `CLAUDE.md` and `docs/`; merge the template's `CLAUDE.md` lines into ours.
 - [x] Switch the environments to `dev`/`prod` (as gtb does): `infra/env/dev.tfvars` only and a
